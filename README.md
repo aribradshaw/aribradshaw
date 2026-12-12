@@ -47,7 +47,7 @@ My upstream audio fixes cover [recording duration](https://github.com/katspaugh/
 
 ## Release history
 
-I use [Bradshaw Versioning](https://github.com/aribradshaw/devlog/blob/main/docs/bradshaw-versioning.md) to give releases a permanent `YEAR.MONTH.UPDATE` identifier and track deployment status separately. Explore the [DevLog TypeScript toolkit](https://github.com/aribradshaw/devlog) or see how players follow a game’s development in [MyFreight’s Captain’s Log](https://aribradshaw.github.io/MyFreight-Wayfinder-DevLog/).
+I use [Bradshaw Versioning](https://github.com/aribradshaw/devlog/blob/main/docs/bradshaw-versioning.md) to give releases a permanent `YEAR.MONTH.UPDATE` identifier and track deployment status separately. Explore the [DevLog TypeScript toolkit](https://github.com/aribradshaw/devlog).
 
 ## [Latest development notes](https://aribradshaw.bio/devlog)
 
