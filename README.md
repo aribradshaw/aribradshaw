@@ -52,9 +52,9 @@ I use [Bradshaw Versioning](https://github.com/aribradshaw/devlog/blob/main/docs
 ## [Latest development notes](https://aribradshaw.bio/devlog)
 
 <!-- devlog:start -->
+- Dec 18, 2026 · [Week of Dec 14: Brick harbor, Flow on Windows, Tanakh reader](https://aribradshaw.bio/devlog/bio-weekly-2026-12-18)
 - Dec 11, 2026 · [Week of Dec 7: A quieter way to practice and a faster map](https://aribradshaw.bio/devlog/bio-weekly-2026-12-11)
 - Dec 4, 2026 · [Week of Nov 30: Picking a Spanish lesson and pasting photos into Bubbles](https://aribradshaw.bio/devlog/bio-weekly-2026-12-04)
-- Nov 27, 2026 · [Week of Nov 23: Flow privacy and filters, OneProfileID Articles, a live agent view](https://aribradshaw.bio/devlog/week-of-nov-23-flow-privacy-and-filters-oneprofileid-articles-a-live-agent-view)
 <!-- devlog:end -->
 
 ---
