@@ -61,4 +61,4 @@ I use [Bradshaw Versioning](https://github.com/aribradshaw/devlog/blob/main/docs
 
 [Flygon LC](https://flygonlc.com/) · [Sunbelt Solutions](https://sunbeltsolutions.org/) · Brickstone Studio LLC · [aribradshaw.bio](https://aribradshaw.bio/)
 
-<sub>You can learn anything in this world by using the Socratic method and following cause-effect chains.</sub>
+<sub>“There is nothing so far removed from us as to be beyond our reach, or so hidden that we cannot discover it.” Descartes</sub>
