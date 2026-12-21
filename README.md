@@ -1,17 +1,12 @@
 # Ari Bradshaw
 
-I’m a software engineer in Phoenix. At [Flygon Labs](https://labs.flygonlc.com/), I build open benchmarks that test what AI models can predict about human biology. I also track whether big AI claims in math and biology hold up to independent checks.
+I’m a software engineer in Phoenix. At [Flygon Labs](https://labs.flygonlc.com/), I build open benchmarks that test what AI models can predict about human biology.
 
 ## Research
 
 - **[Open Aging Bench](https://github.com/Flygon-LC/open-aging-bench)** scores methods on real lab data they’ve never seen. Simple baselines still lead most tasks, so there’s room to beat them.
 - **[BioTwinBench](https://github.com/Flygon-LC/biotwinbench)** tests AI models on human biology, from DNA copying to whole organs. [Leaderboard](https://labs.flygonlc.com/aging/bench#biotwinbench)
 - **[Senolytic selection model](https://github.com/Flygon-LC/senolytic-selection-model)** is a preprint with code. It shows how repeated doses of drugs that clear worn-out cells can leave a harder-to-kill mix. Not peer reviewed.
-- **[Claims tracker](https://labs.flygonlc.com/millennium)** follows who has checked each claimed result and what’s still open.
-
-<!-- claims:start -->
-Latest check, Dec 20, 2026: [Birch and Swinnerton-Dyer rank conjecture](https://labs.flygonlc.com/birch-swinnerton-dyer#claim-openai-bsd). Sutherland reports that all eight checks of the BSD rank proof passed.
-<!-- claims:end -->
 
 ## [Flow](https://github.com/Flygon-LC/flow)
 
