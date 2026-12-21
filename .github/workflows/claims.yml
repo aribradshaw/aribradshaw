@@ -1,4 +1,4 @@
-name: Refresh public devlog
+name: Refresh claim checks
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-devlog
+  group: profile-claims
   cancel-in-progress: false
 
 jobs:
@@ -19,13 +19,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Read published posts
-        run: python3 .github/scripts/devlog.py
-      - name: Publish changed links
+      - name: Read the claims tracker
+        run: python3 .github/scripts/claims.py
+      - name: Publish changed checks
         run: |
           if git diff --quiet -- README.md; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- README.md
-          git commit -m 'Refresh public devlog links'
+          git commit -m 'Refresh claim checks'
           git push origin HEAD:main

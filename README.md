@@ -1,64 +1,59 @@
-<img src="./assets/phoenix.jpg" width="100%" alt="Phoenix skyline, desert mountains and a saguaro in the foreground">
-
 # Ari Bradshaw
 
-I'm a software engineer, musician, and consultant in Phoenix. I build [Flow](https://github.com/Flygon-LC/flow) at [Flygon LC](https://github.com/Flygon-LC), run experiments at [Flygon Labs](https://labs.flygonlc.com/open-research), and make games and [music](https://aribradshaw.music/).
+I’m a software engineer in Phoenix. At [Flygon Labs](https://labs.flygonlc.com/), I build open benchmarks that test what AI models can predict about human biology. I also track whether big AI claims in math and biology hold up to independent checks.
 
-**[Run a campaign in 1976](https://aribradshaw.github.io/1976/)** · **[Inspect an MP3](https://aribradshaw.github.io/audio-browser-lab/)** · **[Compare route algorithms](https://labs.flygonlc.com/p-vs-np/tsp)**
+**[Compare AI models](https://labs.flygonlc.com/aging/bench#biotwinbench)** · **[Submit a method](https://github.com/Flygon-LC/open-aging-bench/blob/main/CONTRIBUTING.md)** · **[Check a claimed proof](https://labs.flygonlc.com/millennium)**
+
+## Research
+
+- **[Open Aging Bench](https://github.com/Flygon-LC/open-aging-bench)** scores methods on real lab data they’ve never seen. A submission is one Python file. Simple baselines still lead most tasks, so there’s room to beat them. [Results](https://labs.flygonlc.com/aging/bench#tasks) · [DOI](https://doi.org/10.5281/zenodo.25175890)
+- **[BioTwinBench](https://github.com/Flygon-LC/biotwinbench)** tests AI models on human biology, from DNA copying to whole organs. An answer fails if it breaks a conservation law or overstates a health benefit. [Leaderboard](https://labs.flygonlc.com/aging/bench#biotwinbench)
+- **[Senolytic selection model](https://github.com/Flygon-LC/senolytic-selection-model)** is a December 2026 preprint with Python code. It shows how repeated doses of drugs that clear worn-out cells can leave a harder-to-kill mix. Not peer reviewed.
+
+### [Claims tracker](https://labs.flygonlc.com/millennium)
+
+I track who has checked each claimed result and what’s still open. The [Lean files](https://labs.flygonlc.com/proofs) state problems such as the Riemann hypothesis precisely, so you can compare a proof with the original question. [RSS](https://labs.flygonlc.com/feed.xml)
+
+<!-- claims:start -->
+- Dec 20, 2026 · [Birch and Swinnerton-Dyer rank conjecture](https://labs.flygonlc.com/birch-swinnerton-dyer#claim-openai-bsd): Sutherland reports that all eight checks of the BSD rank proof passed.
+- Dec 20, 2026 · [A second Lean proof of the extended Riemann hypothesis](https://labs.flygonlc.com/riemann#claim-alpoge-erh): Sutherland verifies that the same statement follows from Luke Sernau’s shorter version of the proofs.
+- Dec 16, 2026 · [CellGemma predicts changes in gene expression](https://labs.flygonlc.com/aging/bench#claim-cellgemma): A pre-registered audit of 229 official held-out perturbations finds unfiltered predictions trail or barely beat a blind mean-shift prior; filtering genes by consensus across control cells recovers some directional signal.
+<!-- claims:end -->
 
 ## [Flow](https://github.com/Flygon-LC/flow)
 
-Walk up to the whiteboard in Flow’s 3D office and you’re looking at your team’s actual project board. Open a card, delegate it to a coding agent, and see when it needs your input.
+An open-source workspace for people and coding agents. Running agents sit at desks in a 3D office, and one that needs an answer walks over to you. Open a card on the whiteboard to delegate it.
 
-<a href="https://github.com/Flygon-LC/flow/blob/main/docs/concepts/12-office.md">
+<p><a href="https://github.com/Flygon-LC/flow/blob/main/docs/concepts/12-office.md">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/flow-office.png">
     <img src="./assets/flow-office.gif" width="100%" alt="Flow demo with a fictional team. Review a coding agent’s request at its desk, walk to the whiteboard, and open the launch copy card.">
   </picture>
-</a>
+</a></p>
 
-Flow connects mind maps, timelines, and task boards. Run it locally without an account, or use the hosted app. Your own runner handles agent work through the [REST API](https://github.com/Flygon-LC/flow/blob/main/docs/api.md) or [MCP server](https://github.com/Flygon-LC/flow/blob/main/docs/mcp-cli.md).
+Agents connect through the [MCP server](https://github.com/Flygon-LC/flow/blob/main/docs/mcp-cli.md) or [REST API](https://github.com/Flygon-LC/flow/blob/main/docs/api.md). **[Run it locally](https://github.com/Flygon-LC/flow#start-locally)** without an account, [sign in](https://flow.flygonlc.com/) or [self-host](https://github.com/Flygon-LC/flow/blob/main/docs/self-hosting.md).
 
-**[Run locally](https://github.com/Flygon-LC/flow#start-locally)** · [Sign in to Flow](https://flow.flygonlc.com/) · [Self-host](https://github.com/Flygon-LC/flow/blob/main/docs/self-hosting.md) · [Office guide](https://github.com/Flygon-LC/flow/blob/main/docs/concepts/12-office.md)
+## Open-source contributions
 
-## [Flygon Labs](https://labs.flygonlc.com/open-research)
+- **WaveSurfer:** recording time [no longer counts pauses](https://github.com/katspaugh/wavesurfer.js/pull/4352), and early seeks [now avoid a WebKit bug](https://github.com/katspaugh/wavesurfer.js/pull/4353).
+- **Verovio:** playback timestamps [find the right page](https://github.com/rism-digital/verovio/pull/4434) of a multi-page score.
+- **OpenSheetMusicDisplay:** combined dynamics such as *sf mp* [are drawn in full](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1724).
+- **Open Math Agents:** Lean-checked steps on four Erdős problems, written with coding agents. [Read one](https://github.com/lefttosolve2/open-math-agents/pull/97468/files).
 
-- **[Open Aging Bench](https://github.com/Flygon-LC/open-aging-bench)** scores predictions against held-out data. [See the results](https://labs.flygonlc.com/aging/bench), including methods that fell short.
-- **[Traveling salesman lab](https://labs.flygonlc.com/p-vs-np/tsp)** lets you compare fast heuristics with exact search on up to 16 cities. [Read the Lean proofs](https://labs.flygonlc.com/proofs) behind the route definitions.
-- **[Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+is%3Amerged+author%3Aaribradshaw+merged%3A2026-11-03..2026-12-11)** merged 50 of my AI-assisted contributions on subproblems of Erdős problems 101, 142, 396, and 1052 in November and December 2026. [Read one reduction in Lean](https://github.com/lefttosolve2/open-math-agents/pull/97468/files).
+## Other projects
 
-## Selected work
+- [Audio Browser Lab](https://aribradshaw.github.io/audio-browser-lab/) shows why the same MP3 seeks differently across browsers.
+- [OneBattery](https://github.com/aribradshaw/onebattery) estimates an Android battery’s real capacity, with no internet permission.
+- [Traveling salesman lab](https://labs.flygonlc.com/p-vs-np/tsp) compares fast heuristics with exact search on up to 16 cities.
+- [GeneaRoute](https://genearoute.com/) connects family trees to the records behind each relationship.
+- [The Forest Grows Back!](https://aribradshaw.itch.io/the-forest-grows-back) is a game with [my music](https://aribradshaw.music/). It placed [2nd of 17](https://itch.io/jam/blank-jam-summer/results) in The Blank Jam.
 
-| Project | What you can do |
-| --- | --- |
-| [OneBattery](https://github.com/aribradshaw/onebattery) | Estimate your Android battery’s usable capacity by measuring current over time. The app has no internet permission. [Get the APK](https://github.com/aribradshaw/onebattery/releases/latest) |
-| [Audio Browser Lab](https://aribradshaw.github.io/audio-browser-lab/) | Find out why the same MP3 seeks differently across browsers. Files stay on your device. [Howler case study](https://github.com/aribradshaw/audio-browser-lab/blob/main/docs/HOWLER-CASE-STUDY.md) |
-| [1976](https://aribradshaw.github.io/1976/) | Play as Carter or Ford. Spend 25 weeks campaigning for 270 electoral votes. [Source](https://github.com/aribradshaw/1976) |
-| [The Forest Grows Back!](https://aribradshaw.itch.io/the-forest-grows-back) | Grow trees, pay taxes, and aim for the cosmos in a game with my original music. [2nd of 17 in The Blank Jam](https://itch.io/jam/blank-jam-summer/results) |
+Most of my other work, including healthcare software, is in private repositories.
 
-My upstream audio fixes cover [recording duration](https://github.com/katspaugh/wavesurfer.js/pull/4352) and [WebKit seeking](https://github.com/katspaugh/wavesurfer.js/pull/4353) in WaveSurfer, plus [timed score navigation](https://github.com/rism-digital/verovio/pull/4434) in Verovio.
+## Get in touch
 
-## Commercial products
+Working on model evaluation, computational biology or formal proofs? Email [labs@flygonlc.com](mailto:labs@flygonlc.com) or [open an issue](https://github.com/Flygon-LC/open-aging-bench/issues/new).
 
-- **[GeneaRoute](https://genearoute.com/)** connects family trees to the records behind each relationship.
-- **[OneProfileID](https://oneprofileid.com/)** gives people one sign-in across apps and control over connected accounts.
-- **[Campaign Baby](https://sunbeltsolutions.org/campaign-baby)** brings maps, walk lists, and phone outreach into one campaign workspace.
-- **[Brickstone Learning](https://learning.brickstone.plus/)** brings lessons, quizzes, and review sessions together.
-
-## Release history
-
-I use [Bradshaw Versioning](https://github.com/aribradshaw/devlog/blob/main/docs/bradshaw-versioning.md) to give releases a permanent `YEAR.MONTH.UPDATE` identifier and track deployment status separately. Explore the [DevLog TypeScript toolkit](https://github.com/aribradshaw/devlog).
-
-## [Latest development notes](https://aribradshaw.bio/devlog)
-
-<!-- devlog:start -->
-- Dec 18, 2026 · [Week of Dec 14: Brick harbor, Flow on Windows, Tanakh reader](https://aribradshaw.bio/devlog/bio-weekly-2026-12-18)
-- Dec 11, 2026 · [Week of Dec 7: A quieter way to practice and a faster map](https://aribradshaw.bio/devlog/bio-weekly-2026-12-11)
-- Dec 4, 2026 · [Week of Nov 30: Picking a Spanish lesson and pasting photos into Bubbles](https://aribradshaw.bio/devlog/bio-weekly-2026-12-04)
-<!-- devlog:end -->
-
----
-
-[Flygon LC](https://flygonlc.com/) · [Sunbelt Solutions](https://sunbeltsolutions.org/) · Brickstone Studio LLC · [aribradshaw.bio](https://aribradshaw.bio/)
+[Why I started Flygon Labs](https://labs.flygonlc.com/about) · [ORCID](https://orcid.org/0009-0008-8549-2273)
 
 <sub>“There is nothing so far removed from us as to be beyond our reach, or so hidden that we cannot discover it.” Descartes</sub>
